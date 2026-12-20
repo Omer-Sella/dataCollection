@@ -1,0 +1,19 @@
+{"harness": "1.1", 
+  "name": "מנטרה יומית",
+  "prompt": "ווידג'ט לאייפון שהוא המנטרה היומית שלי: כל בוקר כשאני קם, בפעם הראשונה שאני מרים את הטלפון באותו יום, כמה כרטיסים של מנטרה שכל אחד מהם אני צריך לקרוא וללחוץ על כפתור של אישרתי. בערב, לכל כרטיס כפתור של קיימתי או כפתור של לא קיימתי.",
+  "look": {
+    "level": 3,
+    "style": "Card stack",
+    "idea": "The mantra to read now, and how many",
+    "hero": "The mantra's words, under a row of marks, one for each card, solid when done",
+    "verdict": "Read / Kept",
+    "archetype": "headline",
+    "palette": "deep purple, white ink, pale pink marks",
+    "type": "rounded"
+  },
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{"kind": "clock", "origin": "asked", "words": "כל בוקר כשאני קם", "every": 720}]
+}

@@ -1,0 +1,15 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "today's mantra card text, which card of how many, morning button 'Read' per card, evening buttons 'Kept' / 'Not kept' per card, day result",
+  "asked": "",
+  "theme": false,
+  "build": "meds",
+  "things": ["index cards", "prayer beads", "sunrise over horizon", "candle", "stacked stones", "journal page"],
+  "ideas": [
+    {"name": "Card stack", "body": "one pale index card with two card edges peeking behind it, deep teal ground", "holds": "card holds the mantra text, edges behind show cards left", "detail": "no ruled lines, no shadows", "own": false, "ground": "#0F3B3A #F4EFE4 #F2B544 #0A2524", "type": "default", "rows": "one mantra per card, buttons under it", "fit": 5},
+    {"name": "Bead string", "body": "a row of round beads on a thin line, warm sand ground, indigo beads", "holds": "one bead per mantra, filled when read, check or x in evening", "detail": "no thread knots, no gloss", "own": false, "ground": "#F3E9DA #2B2F6B #C2552D #1B1A2E", "type": "rounded", "rows": "bead row on top, mantra text below", "fit": 4},
+    {"name": "Sunrise arc", "body": "half sun on a horizon line, sky blue to peach ground, sun climbs", "holds": "sun height shows share of cards read, turns to moon in evening", "detail": "no clouds, no rays", "own": true, "ground": "#CFE6F5 #FFD9B8 #E8622C #14233A", "type": "rounded", "rows": "mantra under horizon", "fit": 3},
+    {"name": "Plain page", "body": "white card, ink text, gray meta, one green accent", "holds": "mantra as headline, small dots for progress", "detail": "no object", "own": false, "ground": "#FFFFFF #111111 #1E7B34 #121419", "type": "default", "rows": "mantra text and one button", "fit": 4, "calm": true}
+  ]
+}
